@@ -1,0 +1,5 @@
+Original Python vs preview control scalar exact match 1320000 entries, missing values 20000
+Original Python vs preview control trajectories exact match 12120000 entries, missing values 0
+All 72 control outcome files checked against Python.
+Valid settings, zero-training pairing, paths, coverage and all saved summaries. Seed 1000 arms 21
+Valid settings, zero-training pairing, paths, coverage and all saved summaries. Seed 2026 arms 21

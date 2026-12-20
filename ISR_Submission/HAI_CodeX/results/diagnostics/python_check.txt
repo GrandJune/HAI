@@ -1,0 +1,5 @@
+Original Python and independent advice rule, first landscape of each K per seed.
+All 100 paired learners, three resets, human-only and 75% uptake, after 100 and 500 training moves.
+Verified first encounters, immediate returns, one-action rows, same-state probabilities,
+all 101 best-fitness points for intact, switched and shuffled tests, and equal-count endpoints.
+Maximum absolute difference 8.881784197001252e-16

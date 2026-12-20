@@ -1,0 +1,2 @@
+Seed 1000. Matched 200 landscapes, 5 rates, (100, 500) training steps, 60,000 trials per condition, all 101 evaluation points. Maximum absolute error 2.89e-15. Elapsed 16.8s.
+Seed 2026. Matched 200 landscapes, 5 rates, (100, 500) training steps, 60,000 trials per condition, all 101 evaluation points. Maximum absolute error 3.89e-15. Elapsed 16.3s.

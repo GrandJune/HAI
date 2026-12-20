@@ -1,0 +1,5 @@
+p=0.00 matched original Python plus independent advice rule: 120 learner checkpoints, 11 outcomes, 12120 test trajectory values. Matched Q, update masks, carried actions, paths and RNG snapshots across all K.
+p=0.50 matched original Python plus independent advice rule: 120 learner checkpoints, 11 outcomes, 12120 test trajectory values. Matched Q, update masks, carried actions, paths and RNG snapshots across all K.
+p=0.25 matched original Python plus independent advice rule: 120 learner checkpoints, 11 outcomes, 12120 test trajectory values. Matched Q, update masks, carried actions, paths and RNG snapshots across all K.
+p=0.75 matched original Python plus independent advice rule: 120 learner checkpoints, 11 outcomes, 12120 test trajectory values. Matched Q, update masks, carried actions, paths and RNG snapshots across all K.
+p=1.00 matched original Python plus independent advice rule: 120 learner checkpoints, 11 outcomes, 12120 test trajectory values. Matched Q, update masks, carried actions, paths and RNG snapshots across all K.

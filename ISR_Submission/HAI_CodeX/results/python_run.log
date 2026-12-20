@@ -1,0 +1,6 @@
+Python K=2 finished in 47.2s cumulative
+Python K=4 finished in 115.2s cumulative
+Python K=6 finished in 186.5s cumulative
+Python K=8 finished in 254.3s cumulative
+Python K=9 finished in 329.9s cumulative
+Original output shapes (200, 100, 6, 11) (200, 100, 6, 101)

@@ -1,0 +1,25 @@
+Size of contrasts (6552, 9)
+1000 rows 76356 63126 10584
+100-500 results by 75% uptake
+ advice_probability      K  learning_steps  evaluation_step  best_control_mean  best_condition_mean  best_difference  best_ci95_low  best_ci95_high
+               0.75 pooled             100               10           0.740476             0.744003         0.003526       0.002903        0.004150
+               0.75 pooled             100              100           0.886422             0.898937         0.012514       0.011530        0.013499
+               0.75 pooled             500               10           0.753600             0.744551        -0.009049      -0.010059       -0.008039
+               0.75 pooled             500              100           0.884529             0.899011         0.014482       0.013387        0.015577
+Min, max at full test 0.0061361937100927 0.0329123995921335
+training_best_100 clear sign change [0.6, 0.65, 0.7, 0.75, 0.8, 0.85]
+unaided_step_10_after_100 clear sign change [0.65, 0.7, 0.75, 0.8, 0.85, 0.9]
+unaided_best_after_100 clear sign change []
+All chart numbers verified
+2026 rows 76356 63126 10584
+100-500 results by 75% uptake
+ advice_probability      K  learning_steps  evaluation_step  best_control_mean  best_condition_mean  best_difference  best_ci95_low  best_ci95_high
+               0.75 pooled             100               10           0.737526             0.740832         0.003306       0.002748        0.003864
+               0.75 pooled             100              100           0.882065             0.895492         0.013427       0.012349        0.014504
+               0.75 pooled             500               10           0.750030             0.741472        -0.008558      -0.009618       -0.007498
+               0.75 pooled             500              100           0.880917             0.895579         0.014662       0.013452        0.015872
+Min, max at full test 0.006588913404493 0.0327949275437621
+training_best_100 clear sign change [0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9]
+unaided_step_10_after_100 clear sign change [0.65, 0.7, 0.75, 0.8, 0.85]
+unaided_best_after_100 clear sign change []
+All paths valid.

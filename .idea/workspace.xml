@@ -1,13 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AirSandboxBuildReloadHold">{}</component>
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
     <list default="true" id="c6b1250a-3dd9-4a7d-bbc1-edde69ef03c6" name="Changes" comment="Modify the SARSA model into a learnable landscape model">
+      <change afterPath="$PROJECT_DIR$/ISR_Submission/HAI_Baseline_C/Prompt_saved" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ISR_Submission/Organic_experiential_learning.py" beforeDir="false" afterPath="$PROJECT_DIR$/ISR_Submission/Organic_experiential_learning.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ISR_Submission/slurm" beforeDir="false" afterPath="$PROJECT_DIR$/ISR_Submission/slurm" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ISR_Submission/HAI_Baseline/Evaluator_Organic_Learning.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/ISR_Submission/HAI_Baseline/Evaluator_Organic_Learning.ipynb" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -51,22 +52,22 @@
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000302527173497" />
-      <entry key="S5" value="1.038127116876939" />
-      <entry key="S10" value="1.433559997381979" />
-      <entry key="S30" value="3.5258470216035542" />
-      <entry key="S60" value="5.3054848568766095" />
-      <entry key="M2" value="6.7950064565195945" />
-      <entry key="M5" value="8.015678658998286" />
-      <entry key="M10" value="8.5650892927821" />
-      <entry key="M15" value="8.838576571774723" />
-      <entry key="M30" value="9.25601072805254" />
-      <entry key="H1" value="9.568868874645984" />
-      <entry key="H2" value="9.76643828619622" />
-      <entry key="H4" value="9.87824130692991" />
-      <entry key="D1" value="9.978970668657492" />
-      <entry key="W1" value="9.996977164469447" />
+      <entry key="MS500" value="1.0000000000000038" />
+      <entry key="S2" value="1.0007800660789292" />
+      <entry key="S5" value="1.2433045543239998" />
+      <entry key="S10" value="3.352816534979062" />
+      <entry key="S30" value="17.843077958521704" />
+      <entry key="S60" value="31.900930822932665" />
+      <entry key="M2" value="44.52345020376343" />
+      <entry key="M5" value="58.59376722374631" />
+      <entry key="M10" value="67.60821278203032" />
+      <entry key="M15" value="72.2091993194261" />
+      <entry key="M30" value="78.67758413683042" />
+      <entry key="H1" value="83.14613273846324" />
+      <entry key="H2" value="85.86024417645763" />
+      <entry key="H4" value="87.3707044564349" />
+      <entry key="D1" value="88.71959723061158" />
+      <entry key="W1" value="88.95971724099395" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -88,23 +89,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.0633724674868768" />
-      <entry key="MS500" value="0.5759438211746788" />
-      <entry key="S2" value="0.8711843455176806" />
-      <entry key="S5" value="0.9843896525652127" />
-      <entry key="S10" value="1.405866628369354" />
-      <entry key="S30" value="3.5121882073013273" />
-      <entry key="S60" value="5.294520884791342" />
-      <entry key="M2" value="6.787271500823419" />
-      <entry key="M5" value="8.011752117754106" />
-      <entry key="M10" value="8.562948125468866" />
-      <entry key="M15" value="8.83710237807684" />
-      <entry key="M30" value="9.255245789222288" />
-      <entry key="H1" value="9.56847793679005" />
-      <entry key="H2" value="9.766240410977536" />
-      <entry key="H4" value="9.878141722499988" />
-      <entry key="D1" value="9.978953977059703" />
-      <entry key="W1" value="9.996974777588061" />
+      <entry key="MS100" value="0.8766057213160351" />
+      <entry key="MS500" value="0.9740042685432446" />
+      <entry key="S2" value="0.9942153142104311" />
+      <entry key="S5" value="1.2404887656462475" />
+      <entry key="S10" value="3.3505842228538527" />
+      <entry key="S30" value="17.840371816616937" />
+      <entry key="S60" value="31.898589079415114" />
+      <entry key="M2" value="44.521658511685985" />
+      <entry key="M5" value="58.59238443910336" />
+      <entry key="M10" value="67.60703620884729" />
+      <entry key="M15" value="72.20814512263338" />
+      <entry key="M30" value="78.676805139981" />
+      <entry key="H1" value="83.14563964009795" />
+      <entry key="H2" value="85.85996382337215" />
+      <entry key="H4" value="87.37055458065527" />
+      <entry key="D1" value="88.71957078322528" />
+      <entry key="W1" value="88.95971342515205" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -160,6 +161,7 @@
       <recent name="E:\Python_Workplace\HAI\Accuracy" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/ISR_Submission/HAI_Baseline" />
       <recent name="E:\Python_Workplace\HAI\Parrots" />
     </key>
   </component>
@@ -309,7 +311,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-34611be1ca5a-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.206" />
+        <option value="bundled-python-sdk-bd0420dd69d0-f23a76ab2c22-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.8311.194" />
       </set>
     </attachedChunks>
   </component>
@@ -376,15 +378,11 @@
       <workItem from="1795001853907" duration="2437000" />
       <workItem from="1795005170537" duration="2061000" />
       <workItem from="1795007533731" duration="169000" />
-      <workItem from="1795007801313" duration="354000" />
-    </task>
-    <task id="LOCAL-00041" summary="Initialize: Figure 1-performance across learning length&#10;&#10;Figure 2-Informed across distance from low peaks">
-      <option name="closed" value="true" />
-      <created>1745067671912</created>
-      <option name="number" value="00041" />
-      <option name="presentableId" value="LOCAL-00041" />
-      <option name="project" value="LOCAL" />
-      <updated>1745067671912</updated>
+      <workItem from="1795007801313" duration="3558000" />
+      <workItem from="1797598638763" duration="1645000" />
+      <workItem from="1797757229154" duration="121000" />
+      <workItem from="1797758576351" duration="182000" />
+      <workItem from="1797774356120" duration="650000" />
     </task>
     <task id="LOCAL-00042" summary="Initialize: Figure 1-performance across learning length&#10;&#10;Figure 2-Informed across distance from low peaks">
       <option name="closed" value="true" />
@@ -770,7 +768,15 @@
       <option name="project" value="LOCAL" />
       <updated>1795007446587</updated>
     </task>
-    <option name="localTasksCounter" value="90" />
+    <task id="LOCAL-00090" summary="Modify the SARSA model into a learnable landscape model">
+      <option name="closed" value="true" />
+      <created>1795008327375</created>
+      <option name="number" value="00090" />
+      <option name="presentableId" value="LOCAL-00090" />
+      <option name="project" value="LOCAL" />
+      <updated>1795008327375</updated>
+    </task>
+    <option name="localTasksCounter" value="91" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">

@@ -1,0 +1,11 @@
+Please refactor @folder:ISR_Submission/HAI_Baseline/ into a hybrid Python–C++ implementation to substantially accelerate simulation execution while preserving my original experimental design.
+
+- **Python:** Retain experimental parameters, multiprocessing, randomization control, outcome aggregation, and data export.
+- **C++:** Accelerate computationally intensive operations, including landscape generation, fitness evaluation, and solver search. Use caching and computational reuse wherever mathematically equivalent.
+- Preserve all original search mechanisms, randomization logic, repetition counts, outcome measures, and output formats. Do not introduce additional assumptions or change statistical independence across experimental conditions.
+- Mimic my existing coding style, parameter definitions, and function structure. Avoid excessive abstraction and unnecessary refactoring.
+- Use Python’s built-in `ctypes` to interface with C++ and minimize additional package dependencies.
+- Preserve all original files. Create separate hybrid implementation files and a `slurm_hybrid` script that automatically compiles C++ and runs the experiment through `sbatch`.
+- Validate the hybrid implementation against the original Python implementation using identical random draws and reduced repetitions. Report numerical consistency, execution speed improvements, and required dependencies.
+
+You need to create a new folder in parallel to @folder:ISR_Submission/HAI_Baseline/ , can name it as HAI_Baseline_C.

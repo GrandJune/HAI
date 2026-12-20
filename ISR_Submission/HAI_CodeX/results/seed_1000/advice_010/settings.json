@@ -1,0 +1,53 @@
+{
+  "N": 10,
+  "K_list": [
+    2,
+    4,
+    6,
+    8,
+    9
+  ],
+  "learning_steps_list": [
+    0,
+    100,
+    200,
+    300,
+    400,
+    500
+  ],
+  "landscape_iteration": 40,
+  "individual_reset_num": 100,
+  "search_iteration": 100,
+  "evaluation_reset_num": 3,
+  "alpha": 0.8,
+  "gamma": 0.9,
+  "tau_learning": 1.0,
+  "tau_evaluation": 0.1,
+  "compute_accuracy": true,
+  "base_seed": 1000,
+  "advice_probability": 0.1,
+  "advice_realized": 0.09994410000000001,
+  "advice_rule": "Highest immediate fitness among all mandatory single-bit moves. First maximizing action for ties. Training only.",
+  "measures": [
+    "evaluation_best_fitness",
+    "evaluation_best_rank",
+    "evaluation_final_fitness",
+    "evaluation_fitness_gain",
+    "training_best_fitness",
+    "training_final_fitness",
+    "informed_percentage",
+    "state_coverage",
+    "action_coverage",
+    "q_accuracy",
+    "experienced_q_accuracy"
+  ],
+  "train": [
+    "best",
+    "current"
+  ],
+  "discovery": [
+    "distinct_states",
+    "found_global_best",
+    "improved_after_10"
+  ]
+}

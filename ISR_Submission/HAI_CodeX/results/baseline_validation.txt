@@ -1,0 +1,5 @@
+Matched landscape, training and evaluation paths, Q-tables, updates and RNG states.
+Matched 120 individual checkpoints and 12120 trajectory values.
+Maximum absolute errors for the 11 measures in worker order: [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+Serial worker time: Python 1.1360 s, hybrid 0.0738 s, speedup 15.39x
+Matched 46380 action draws in search order.
