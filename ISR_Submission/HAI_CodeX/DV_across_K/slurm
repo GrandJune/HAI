@@ -1,0 +1,12 @@
+#!/bin/bash
+#SBATCH --job-name=HAI_DV_across_K
+#SBATCH --partition=long
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=40
+#SBATCH --mem=32G
+#SBATCH --time=1-00:00:00
+set -euo pipefail
+cd "${SLURM_SUBMIT_DIR:-$PWD}"
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+bash build.sh
+srun --ntasks=1 "${PYTHON:-python}" -u -B HAI_DV_across_K.py --all --workers "${SLURM_CPUS_PER_TASK:-8}" --output "runs/${SLURM_JOB_ID}" "$@"

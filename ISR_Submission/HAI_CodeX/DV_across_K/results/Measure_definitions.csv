@@ -1,0 +1,31 @@
+metric,title,unit,better,definition,figure
+mean,Mean fitness,Fitness,higher,Average fitness at the 100 destinations. Each move counts equally.,01
+final,Final fitness,Fitness,higher,Fitness at move 100. The learner must implement the last position.,01
+last_10,Mean fitness over the last 10 moves,Fitness,higher,Average fitness on moves 91–100. This smooths fluctuations at the deadline.,01
+discounted,Discounted mean fitness,Fitness,higher,"Average fitness on moves 1–100, weighted by 0.9 raised to the move number minus one. Weights sum to one.",01
+best_10,Best fitness by move 10,Fitness,higher,Highest fitness seen at the start or in the first 10 moves.,02
+best_100,Best fitness by move 100,Fitness,higher,Highest fitness seen from the start through move 100. This is the original discovery measure.,02
+mean_best,Average best fitness across deadlines,Fitness,higher,Average of the running record at deadlines 1–100. A good solution found early counts for longer.,02
+gain,Improvement over the starting solution,Fitness gain,higher,Best fitness by move 100 minus starting fitness. Matched starts make differences identical to those for best fitness.,02
+hit_global,Reach the global optimum,Tests (%),higher,"Share of tests that visit the best of all 1,024 states at least once by move 100.",03
+hit_10,Reach the top 10 states,Tests (%),higher,Share visiting a state ranked 1–10 by move 100. The qualifying set always contains exactly 10 states.,03
+hit_90,Reach fitness of at least 0.90,Tests (%),higher,Share reaching normalized fitness of 0.90 or more by move 100. The number of qualifying states varies.,03
+time_global,Time to the global optimum,Moves,lower,"Mean moves to first reach rank 1, capped at 100. A flat curve near 100 can reflect frequent misses.",04
+time_10,Time to the top 10 states,Moves,lower,"Mean moves to first reach a state ranked 1–10, capped at 100.",04
+time_90,Time to fitness of at least 0.90,Moves,lower,"Mean moves to first reach normalized fitness of at least 0.90, capped at 100.",04
+raw_mean,Raw mean fitness,Raw fitness,higher,"Mean of the original NK payoffs on moves 1–100, before rescaling each landscape to [0, 1].",05
+raw_final,Raw final fitness,Raw fitness,higher,"Original NK payoff at the final destination, before rescaling.",05
+raw_best,Raw best fitness,Raw fitness,higher,"Highest original NK payoff found by move 100, including the starting state.",05
+raw_shortfall,Raw gap to the optimum,Payoff gap,lower,Highest possible raw payoff on this landscape minus the best raw payoff found.,05
+mean_percentile,Average percentile of visited states,Percentile,higher,"Mean share of the other 1,023 states with lower fitness, expressed on a 0–100 scale. Moves 1–100.",06
+best_rank,Rank of the best discovery,Rank,lower,"Mean rank of the best solution through move 100. Rank 1 is best and rank 1,024 is worst.",06
+best_neighbor,Best available one-bit move,Moves (%),context,Share of test decisions that select the highest-fitness neighbor. Even the best neighbor can be downhill.,06
+distinct,Distinct test states,States,context,"Number of different states visited in a test, including the starting state. At most 101.",07
+known_share,Moves from states learned in training,Moves (%),context,Share of decisions made from an updated Q-table row. Repeat visits count each time.,07
+state_coverage,State coverage,States (%),context,"Share of 1,024 configurations with at least one Q update during training.",07
+action_coverage,State–action coverage,Pairs (%),context,"Share of 10,240 state–action pairs updated during training.",07
+train_best,Best fitness during training,Fitness,higher,"Best solution encountered through the training checkpoint. For zero practice, the training start counts.",08
+train_final,Fitness at the end of training,Fitness,higher,"Current solution at the training checkpoint. For zero practice, this is the training start.",08
+q_accuracy,Q accuracy across the full table,Accuracy index,higher,One minus relative RMSE against the learner’s own softmax policy values at temperature 1. The zero table scores 0.,08
+experienced_q_accuracy,Q accuracy on updated pairs,Accuracy index,higher,"The same index over updated pairs only. Untrained learners have no updated pairs, so that series is omitted.",08
+start,Starting fitness,Fitness,context,"Initial evaluation fitness, matched across all conditions. Used for verification.",

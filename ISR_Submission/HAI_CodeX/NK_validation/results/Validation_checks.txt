@@ -1,0 +1,16 @@
+Verified scalar Python calculations for all K and all three seeds.
+First landscape, one learner per K and seed. Compared all states, peak counts,
+ascent, training measures, all 11 test conditions and the saved path checkpoints.
+Maximum absolute difference 5.551115123125783e-16
+Compared to unmodified HAI_Baseline/Organic_experiential_learning.py at all ten K values and all three seeds.
+Sample per seed and K: first landscape, two learners, three resets, six budgets, nine evaluation checkpoints.
+Checked training best and current, state and pair counts, evaluation best, current, gain, rank and trajectories.
+Maximum absolute difference across measures including counts 5.684341886080802e-14
+Comparing seed 1000 all 200 landscapes at the original K values.
+Matched training, coverage, evaluation best and last fitness, best rank, global hits, and all nine sampled deadlines. Maximum absolute difference for evaluation best or last fitness 9.992007221626409e-16
+Zero AI for all six training checkpoints, 25% and 75% at 500. Search conditions ['uniform' 'hill' 'q_100' 'q_200' 'q_300' 'q_400' 'q_500' 'stop_at_peak'
+ 'accept_better' 'advice_25' 'advice_75']
+Comparing seed 2026 all 200 landscapes at the original K values.
+Matched training, coverage, evaluation best and last fitness, best rank, global hits, and all nine sampled deadlines. Maximum absolute difference for evaluation best or last fitness 9.992007221626409e-16
+Zero AI for all six training checkpoints, 25% and 75% at 500. Search conditions ['uniform' 'hill' 'q_100' 'q_200' 'q_300' 'q_400' 'q_500' 'stop_at_peak'
+ 'accept_better' 'advice_25' 'advice_75']

@@ -1,0 +1,18 @@
+The six smoke-test files match the rerun exactly, including every stored field.
+Passed immediate, first-move, deadline and missed-target checks.
+Seed 1000 scalar Python vs accelerated implementation, K 0–9, first landscape, one learner, 3 starts, 16 conditions, 30 measures. Max abs. difference 7.771561172376096e-16
+Seed 2026 scalar Python vs accelerated implementation, K 0–9, first landscape, one learner, 3 starts, 16 conditions, 30 measures. Max abs. difference 1.4210854715202004e-14
+Seed 314159 scalar Python vs accelerated implementation, K 0–9, first landscape, one learner, 3 starts, 16 conditions, 30 measures. Max abs. difference 1.4210854715202004e-14
+Seed 1000 all common NK_validation cells, max abs. difference 1.4210854715202004e-14
+Seed 1000 original five K, matched performance and Q outcomes, max abs. difference 5.684341886080802e-14
+Seed 2026 all common NK_validation cells, max abs. difference 1.4210854715202004e-14
+Seed 2026 original five K, matched performance and Q outcomes, max abs. difference 5.684341886080802e-14
+Seed 314159 all common NK_validation cells, max abs. difference 1.4210854715202004e-14
+Seed 1000 matched HAI_Baseline, all K, first landscape, two learners, three restarts, six budgets, 13 shared outcomes. Max abs. difference 7.105427357601002e-15
+Seed 2026 matched HAI_Baseline, all K, first landscape, two learners, three restarts, six budgets, 13 shared outcomes. Max abs. difference 3.552713678800501e-15
+Seed 314159 matched HAI_Baseline, all K, first landscape, two learners, three restarts, six budgets, 13 shared outcomes. Max abs. difference 7.105427357601002e-15
+Notebook executed without errors or warnings. All 15 displayed figures match the PNGs. All local links resolve.
+The exported notebook preview contains the same 15 images in the same order.
+original : all 4,800 means and 14,100 paired estimates (including intervals and undefined cells) match the landscape data. All 20 summarized outcomes, the practice increments and time-weight direction checks passed.
+replication : all 4,800 means and 14,100 paired estimates (including intervals and undefined cells) match the landscape data. All 20 summarized outcomes, the practice increments and time-weight direction checks passed.
+Checked 12 data archives. Primary data are separate from smoke tests.

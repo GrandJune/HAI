@@ -1,6 +1,7 @@
 .DS_Store
 __pycache__/
 *.py[cod]
-/reference/HAI_Baseline_C/libhai.so
-/tmp/
-/.venv/
+*.so
+.ipynb_checkpoints/
+.venv/
+tmp/

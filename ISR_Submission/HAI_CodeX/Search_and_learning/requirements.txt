@@ -1,0 +1,9 @@
+# Use Python 3.12. Only NumPy and a C++17 compiler are needed for simulation.
+numpy==1.26.4
+# Local evaluator
+scipy==1.17.1
+matplotlib==3.10.9
+pandas>=2.0
+ipykernel>=6
+nbformat>=5
+nbclient>=0.8
